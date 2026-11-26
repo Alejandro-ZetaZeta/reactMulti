@@ -1,0 +1,68 @@
+import { accents } from './theme';
+
+export const exercises = [
+  {
+    n: '01',
+    route: '/area',
+    icon: '📐',
+    title: 'Área y perímetro',
+    blurb: 'Círculo, rectángulo, triángulo',
+    accent: accents.area,
+  },
+  {
+    n: '02',
+    route: '/temperature',
+    icon: '🌡️',
+    title: 'Temperatura',
+    blurb: 'Celsius y Fahrenheit',
+    accent: accents.temperature,
+  },
+  {
+    n: '03',
+    route: '/table',
+    icon: '✖️',
+    title: 'Multiplicación',
+    blurb: 'Tablas del 1 al 10',
+    accent: accents.table,
+  },
+  {
+    n: '04',
+    route: '/bmi',
+    icon: '🫀',
+    title: 'Calculadora de IMC',
+    blurb: 'Peso, altura y rango',
+    accent: accents.bmi,
+  },
+  {
+    n: '05',
+    route: '/primes',
+    icon: '🔢',
+    title: 'Números primos',
+    blurb: 'Todos los primos hasta N',
+    accent: accents.primes,
+  },
+  {
+    n: '06',
+    route: '/guess',
+    icon: '🎯',
+    title: 'Adivina el número',
+    blurb: 'Del 1 al 100, ¿lo aciertas?',
+    accent: accents.guess,
+  },
+  {
+    n: '07',
+    route: '/compound',
+    icon: '📈',
+    title: 'Interés compuesto',
+    blurb: 'Mira crecer el saldo',
+    accent: accents.compound,
+  },
+  {
+    n: '08',
+    route: '/currency',
+    icon: '💱',
+    title: 'Conversor de divisas',
+    blurb: 'Cinco divisas, un toque',
+    accent: accents.currency,
+  },
+];
