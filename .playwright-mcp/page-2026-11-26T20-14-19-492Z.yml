@@ -1,0 +1,23 @@
+- generic [ref=f7e13]:
+  - generic [ref=f7e14]:
+    - button "Back to the menu" [ref=f7e15] [cursor=pointer]:
+      - generic [ref=f7e16]: ←
+    - generic [ref=f7e17]: 05 · LOGIC
+  - generic [ref=f7e18]: Prime Numbers
+  - generic [ref=f7e20]:
+    - generic [ref=f7e21]:
+      - generic [ref=f7e22]: UPPER LIMIT
+      - generic [ref=f7e23]:
+        - generic [ref=f7e24]: Find every prime up to
+        - textbox "Find every prime up to" [ref=f7e26]:
+          - /placeholder: e.g. 100
+          - text: "50"
+      - button "Find primes" [active] [ref=f7e27] [cursor=pointer]
+    - generic [ref=f7e30]:
+      - generic [ref=f7e31]:
+        - generic [ref=f7e32]: Primes found
+        - generic [ref=f7e33]: "15"
+      - generic [ref=f7e35]:
+        - generic [ref=f7e36]: Largest
+        - generic [ref=f7e37]: "47"
+      - generic [ref=f7e39]: 2 3 5 7 11 13 17 19 23 29 31 37 41 43 47

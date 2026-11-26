@@ -1,0 +1,23 @@
+- generic [ref=f5e13]:
+  - generic [ref=f5e14]:
+    - button "Back to the menu" [ref=f5e15] [cursor=pointer]:
+      - generic [ref=f5e16]: ←
+    - generic [ref=f5e17]: 06 · GAME
+  - generic [ref=f5e18]: Guess the Number
+  - generic [ref=f5e20]:
+    - generic [ref=f5e21]:
+      - generic [ref=f5e22]:
+        - generic [ref=f5e23]: RANGE 1 — 100
+        - generic [ref=f5e24]:
+          - generic [ref=f5e25]: ATTEMPTS
+          - generic [ref=f5e26]: "1"
+      - generic [ref=f5e27]:
+        - generic [ref=f5e28]: Your guess
+        - textbox "Your guess" [ref=f5e30]:
+          - /placeholder: Between 1 and 100
+      - button "Submit guess" [active] [ref=f5e31] [cursor=pointer]
+    - generic [ref=f5e34]:
+      - generic [ref=f5e35]: ↓
+      - generic [ref=f5e36]:
+        - generic [ref=f5e37]: Go lower
+        - generic [ref=f5e38]: 50 is above the secret number.

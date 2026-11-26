@@ -1,0 +1,31 @@
+- generic [ref=f1e13]:
+  - generic [ref=f1e14]:
+    - button "Volver al menú" [ref=f1e15] [cursor=pointer]:
+      - generic [ref=f1e16]: ←
+    - generic [ref=f1e17]: 04 · SALUD
+  - generic [ref=f1e18]: Calculadora de IMC
+  - generic [ref=f1e20]:
+    - generic [ref=f1e21]:
+      - generic [ref=f1e22]: MEDIDAS
+      - generic [ref=f1e23]:
+        - generic [ref=f1e24]:
+          - generic [ref=f1e25]: Peso
+          - generic [ref=f1e26]:
+            - textbox "Peso" [ref=f1e27]:
+              - /placeholder: p. ej. 70
+              - text: "70"
+            - generic [ref=f1e28]: kg
+        - generic [ref=f1e29]:
+          - generic [ref=f1e30]: Altura
+          - generic [ref=f1e31]:
+            - textbox "Altura" [ref=f1e32]:
+              - /placeholder: p. ej. 175
+              - text: "175"
+            - generic [ref=f1e33]: cm
+      - button "Calcular IMC" [active] [ref=f1e34] [cursor=pointer]
+    - generic [ref=f1e38]:
+      - generic [ref=f1e39]: 22,9
+      - generic [ref=f1e40]: KG / M²
+      - generic [ref=f1e41]: Peso normal
+      - generic [ref=f1e43]: Dentro del rango saludable.
+    - generic [ref=f1e36]: Un IMC saludable está entre 18,5 y 24,9. El IMC es una referencia aproximada, no un diagnóstico.
